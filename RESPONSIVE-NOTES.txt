@@ -1,0 +1,15 @@
+VELORA RESPONSIVE UPDATE
+
+- Added shared responsive rules in style/responsive.css.
+- Linked the responsive stylesheet from all 22 HTML pages.
+- Added responsive layouts for navigation, hero, product grids, offer cards,
+  homepage sections, and footer.
+- Added global box-sizing, image overflow protection, keyboard focus styles,
+  smooth scrolling, and reduced-motion support.
+- Original page content, assets, and JavaScript files were retained.
+
+Test widths recommended: 320, 375, 430, 560, 768, 820, 1024, 1280, and 1440px.
+
+This is a CSS-based responsive pass. Please preview all pages in a browser before
+publishing, because exact visual behavior can vary with the original content and
+browser rendering.
